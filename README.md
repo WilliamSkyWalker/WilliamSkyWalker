@@ -2,12 +2,6 @@
 
 Previously worked at **Alibaba**. / 曾就职于**阿里巴巴**。
 
-**Open to work · 求职中**
-
-I'm looking for **Staff SDET**, **SDET Manager**, or **AI Agent Development** opportunities in **Shanghai or remotely**.
-
-我正在寻找 **Staff SDET、SDET Manager 或 AI Agent 开发**相关机会，工作地点为**上海或远程**。
-
 📫 **Contact / 联系方式:** [weilun.da@qq.com](mailto:weilun.da@qq.com)
 
 ## What I'm building / 正在开发
@@ -33,4 +27,4 @@ Requires Python 3.10+, pipx, and your chosen AI client. / 需先安装 Python 3.
 
 [Website / 官网](https://saygo.work/) · [Source / 源码](https://github.com/WilliamSkyWalker/saygo) · [PyPI](https://pypi.org/project/saygo-agent-control/) · [Setup guide / 接入指南](https://github.com/WilliamSkyWalker/saygo#programming-agent-setup)
 
-欢迎交流测试开发、质量工程管理和 AI Agent 工程化相关机会。
+欢迎交流测试开发、质量工程管理和 AI Agent 工程化。
